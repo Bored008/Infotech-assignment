@@ -1,6 +1,4 @@
-/* Page Sections & Responsive Layout (1440 / 1280 / 768 / 375 + Fluid) */
-
-/* ---- Header / Navbar ---- */
+/* Header */
 .site-header {
   position: relative;
   z-index: 50;
@@ -98,14 +96,12 @@
   height: 28px;
 }
 
-/* Tablet (768px+): show Contact Us button next to hamburger */
 @media (min-width: 768px) {
   .header-cta {
     display: inline-flex;
   }
 }
 
-/* Desktop (1024px+): show full nav, hide hamburger */
 @media (min-width: 1024px) {
   .desktop-nav {
     display: flex;
@@ -116,7 +112,7 @@
   }
 }
 
-/* ---- Hero Section ---- */
+/* Hero */
 .hero {
   position: relative;
   background: linear-gradient(180deg, var(--color-hero-bg-top) 0%, var(--color-hero-bg-bottom) 100%);
@@ -184,7 +180,7 @@
   display: block;
 }
 
-/* Mobile tweaks for floating badges so they never overlap or clip */
+/* Compact mobile badges */
 @media (max-width: 519px) {
   .stat-badge {
     padding: 8px 12px;
@@ -234,7 +230,6 @@
   }
 }
 
-/* Tablet layout (768px) */
 @media (min-width: 768px) {
   .hero {
     padding-block: 36px 56px;
@@ -257,7 +252,6 @@
   }
 }
 
-/* Desktop layout (1024px+ / 1280px / 1440px) */
 @media (min-width: 1024px) {
   .hero {
     padding-block: 44px 72px;
@@ -294,7 +288,7 @@
   }
 }
 
-/* ---- Why Compliance Matters Section ---- */
+/* Why Compliance Matters */
 .compliance {
   position: relative;
   background-color: var(--color-white);
@@ -338,7 +332,6 @@
   position: absolute;
   top: -48px;
   right: 4px;
-  display: block;
   width: 28px;
   height: auto;
   margin: 0;
@@ -382,7 +375,6 @@
   opacity: 0.9;
 }
 
-/* Tablet tweaks */
 @media (min-width: 768px) {
   .compliance__media {
     max-width: 520px;
@@ -397,7 +389,6 @@
   }
 }
 
-/* Desktop layout (1024px+ / 1280px / 1440px) */
 @media (min-width: 1024px) {
   .compliance {
     padding-block: 64px 88px;

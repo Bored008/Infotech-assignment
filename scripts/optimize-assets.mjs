@@ -72,7 +72,6 @@ async function main() {
 
     const afterStat = await fs.stat(dest);
     let finalPngSize = afterStat.size;
-    // Keep original if palette re-encoding happened to be larger
     if (afterStat.size > beforeStat.size) {
       await fs.copyFile(src, dest);
       finalPngSize = beforeStat.size;
@@ -84,7 +83,6 @@ async function main() {
       console.log(`opt    ${entry.name} (${formatKB(beforeStat.size)} -> ${formatKB(afterStat.size)}, -${pct}%)`);
     }
 
-    // Generate WebP copy for large illustrations only when smaller than the kept PNG
     if (!isIcon) {
       const webpDest = path.join(destDir, `${path.basename(entry.name, ext)}.webp`);
       await sharp(src).webp({ quality: 86, effort: 6 }).toFile(webpDest);

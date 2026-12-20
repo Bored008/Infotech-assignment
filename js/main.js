@@ -45,7 +45,6 @@
     }
   });
 
-  // Close drawer automatically when resizing into desktop layout
   const desktopQuery = window.matchMedia('(min-width: 1024px)');
   desktopQuery.addEventListener('change', (event) => {
     if (event.matches && drawer.classList.contains('is-open')) {
@@ -53,13 +52,12 @@
     }
   });
 
-  // Subtle GPU-composited animations using GSAP + ScrollTrigger
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!prefersReducedMotion && typeof window.gsap !== 'undefined') {
     const { gsap, ScrollTrigger } = window;
     if (ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
 
-    // Hero entrance stagger (uses gsap.from so content stays visible if CDN fails)
+    // Use gsap.from so content stays visible if the CDN fails to load.
     const heroTl = gsap.timeline({ defaults: { ease: 'power2.out', duration: 0.6 } });
     heroTl
       .from('.hero__title', { y: 20, opacity: 0 })
@@ -69,7 +67,6 @@
       .from('.hero__img', { scale: 0.96, opacity: 0, duration: 0.7 }, '-=0.65')
       .from('.stat-badge', { y: 14, opacity: 0, stagger: 0.12, duration: 0.5 }, '-=0.4');
 
-    // Subtle continuous float on hero stat badges
     gsap.to('.stat-badge--trusted', {
       y: -6,
       duration: 2.8,
@@ -87,7 +84,6 @@
       delay: 1.3,
     });
 
-    // Scroll-triggered reveal for "Why Compliance Matters"
     if (ScrollTrigger) {
       gsap.from('.compliance__header', {
         y: 20,
