@@ -1,0 +1,12 @@
+{
+  "name": "infotech-wizard-compliance",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "optimize": "node scripts/optimize-assets.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.2"
+  }
+}

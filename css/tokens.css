@@ -1,0 +1,83 @@
+/* Design tokens extracted from Figma frames:
+   41:3724 (Desktop), 41:4767 (Tablet), 41:4882 (Mobile), 65:72 (Hover Effect) */
+
+:root {
+  /* Colors */
+  --color-primary: #4356d6;
+  --color-accent-dark: #051aa3;
+  --color-surface: #fafbff;
+  --color-surface-border: #e2e7ff;
+  --color-white: #ffffff;
+  --color-text: #000000;
+  --color-text-muted: #1f2430;
+  --color-hero-bg-top: #ffffff;
+  --color-hero-bg-bottom: #f6f7fe;
+  --color-star: #f5b400;
+  --color-backdrop: rgba(0, 0, 0, 0.55);
+
+  /* Typography */
+  --font-family-base: 'Roboto', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Mobile-first type scale (41:4882) */
+  --text-h1-size: 38px;
+  --text-h1-lh: 48px;
+  --text-h2-size: 34px;
+  --text-h2-lh: 48px;
+  --text-lg-title-size: 22px;
+  --text-lg-title-lh: 32px;
+  --text-title-size: 19px;
+  --text-body-size: 18px;
+  --text-body-lh: 32px;
+
+  /* Layout & Spacing */
+  --container-max: 1240px;
+  --container-pad: 20px;
+  --header-height: 76px;
+  --section-pad-y: 52px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+
+  /* Elevation & Motion */
+  --shadow-float: 0 10px 30px rgba(67, 86, 214, 0.12);
+  --shadow-card-hover: 0 4px 4px rgba(0, 0, 0, 0.1);
+  --shadow-drawer: -10px 0 32px rgba(0, 0, 0, 0.18);
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration-fast: 180ms;
+  --duration-drawer: 260ms;
+}
+
+/* Tablet typography scale (41:4767) */
+@media (min-width: 768px) {
+  :root {
+    --text-h1-size: 54px;
+    --text-h1-lh: 75px;
+    --text-h2-size: 46px;
+    --text-h2-lh: 60px;
+    --text-lg-title-size: 24px;
+    --text-lg-title-lh: 32px;
+    --text-title-size: 20px;
+
+    --container-pad: 40px;
+    --header-height: 88px;
+    --section-pad-y: 64px;
+  }
+}
+
+/* Desktop typography scale (41:3724) */
+@media (min-width: 1024px) {
+  :root {
+    --text-h1-size: 64px;
+    --text-h1-lh: 85px;
+    --text-h2-size: 48px;
+    --text-h2-lh: 70px;
+    --text-lg-title-size: 24px;
+    --text-lg-title-lh: 32px;
+    --text-title-size: 20px;
+
+    --container-pad: 48px;
+    --header-height: 100px;
+    --section-pad-y: 50px;
+  }
+}

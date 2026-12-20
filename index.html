@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Simplifying Compliance For Research Analysts. End-to-end compliance support, hassle-free regulatory filings, and proactive risk protection."
+    />
+    <title>Compliance For Research Analysts</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
+    <link rel="preload" as="image" href="assets/images/hero-illustration.png" fetchpriority="high" />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="container site-header__inner">
+        <a href="#home" class="brand-logo" aria-label="Home">
+          <img src="assets/icons/logo.png" alt="Brand Logo" width="159" height="58" />
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#home" class="desktop-nav__link desktop-nav__link--active">Home</a>
+          <a href="#why-compliance" class="desktop-nav__link">About Us</a>
+          <a href="#services" class="desktop-nav__link">Our Services</a>
+          <a href="#pricing" class="desktop-nav__link">Pricing</a>
+          <a href="#faq" class="desktop-nav__link">FAQ</a>
+          <a href="#contact" class="desktop-nav__link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#contact" class="btn btn--primary header-cta">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span>Contact Us</span>
+          </a>
+
+          <button
+            type="button"
+            class="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-controls="mobile-drawer"
+            aria-expanded="false"
+            data-drawer-open
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Slide-out Navigation Drawer (Figma 41:6825 Tablet / 3:1159 Mobile) -->
+    <div class="drawer-backdrop" data-drawer-backdrop aria-hidden="true"></div>
+    <aside
+      id="mobile-drawer"
+      class="drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Navigation menu"
+      aria-hidden="true"
+      data-drawer
+    >
+      <div class="drawer__header">
+        <a href="#home" class="brand-logo" aria-label="Home" data-drawer-link>
+          <img src="assets/icons/logo.png" alt="Brand Logo" width="159" height="58" />
+        </a>
+        <button
+          type="button"
+          class="drawer__close"
+          aria-label="Close navigation menu"
+          data-drawer-close
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <nav class="drawer__nav" aria-label="Mobile navigation">
+        <a href="#home" class="drawer__link drawer__link--active" data-drawer-link>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3l9-8z" />
+          </svg>
+          <span>Home</span>
+        </a>
+        <a href="#why-compliance" class="drawer__link" data-drawer-link>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" />
+          </svg>
+          <span>About Us</span>
+        </a>
+        <a href="#services" class="drawer__link" data-drawer-link>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="9" r="3" />
+            <path d="M12 3v1.5M12 13.5V15M6.8 6l1.1 1.1M16.1 11.9l1.1 1.1M6 9h1.5M16.5 9H18M6.8 12l1.1-1.1M16.1 6.1l1.1-1.1" />
+            <path d="M4 18l3-1h4l4 1h5l-2 3H8l-4-3z" />
+          </svg>
+          <span>Our Services</span>
+        </a>
+        <a href="#pricing" class="drawer__link" data-drawer-link>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M21.41 11.58l-9-9A2 2 0 0 0 11 2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 .59 1.42l9 9a2 2 0 0 0 2.82 0l7-7a2 2 0 0 0 0-2.84zM6.5 8A1.5 1.5 0 1 1 8 6.5 1.5 1.5 0 0 1 6.5 8z" />
+          </svg>
+          <span>Pricing</span>
+        </a>
+        <a href="#faq" class="drawer__link" data-drawer-link>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 5.92 2 10.75c0 2.31 1.05 4.4 2.75 5.95L4 21l4.6-1.84c1.08.3 2.22.46 3.4.46 5.52 0 10-3.92 10-8.87S17.52 2 12 2zm.75 13h-1.5v-1.5h1.5V15zm1.42-4.88l-.68.69c-.54.54-.74.99-.74 1.94h-1.5v-.38c0-.83.34-1.58.88-2.12l.93-.95a1.5 1.5 0 1 0-2.56-1.06H9a3 3 0 1 1 5.17 2z" />
+          </svg>
+          <span>FAQ</span>
+        </a>
+        <a href="#contact" class="drawer__link" data-drawer-link>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3H7a2 2 0 0 0-2 2v1H3v2h2v3H3v2h2v3H3v2h2v1a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-6 4a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zm4.5 10.5h-9v-.8c0-1.66 2.68-2.7 4.5-2.7s4.5 1.04 4.5 2.7v.8z" />
+          </svg>
+          <span>Contact</span>
+        </a>
+      </nav>
+
+      <a href="#contact" class="btn btn--primary btn--full drawer__cta" data-drawer-link>
+        Contact Us
+      </a>
+    </aside>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="home" aria-labelledby="hero-heading">
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <h1 class="hero__title" id="hero-heading">
+              Simplifying
+              <span class="underline-accent">
+                Compliance
+                <svg
+                  class="underline-accent__stroke"
+                  viewBox="0 0 360 16"
+                  fill="none"
+                  preserveAspectRatio="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M3 10.5C95 4.2 215 2.4 357 8.5"
+                    stroke="#4356d6"
+                    stroke-width="3.5"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M16 14C115 9.2 225 8.5 344 12"
+                    stroke="#4356d6"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    opacity="0.6"
+                  />
+                </svg>
+              </span>
+              For Research Analysts
+            </h1>
+
+            <p class="hero__lead">
+              Stay Focused On Your Insights—We'll Handle The Compliance. Our Expert Solutions
+              Ensure Your Research Practices Meet Every Regulatory Requirement With Confidence And
+              Ease
+            </p>
+
+            <ul class="checklist hero__checklist" id="services">
+              <li class="checklist__item">
+                <svg class="checklist__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-1.15 14.35L6.5 12l1.4-1.4 2.95 2.95 5.25-5.25 1.4 1.4z" />
+                </svg>
+                <span>End-To-End Compliance Support</span>
+              </li>
+              <li class="checklist__item">
+                <svg class="checklist__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-1.15 14.35L6.5 12l1.4-1.4 2.95 2.95 5.25-5.25 1.4 1.4z" />
+                </svg>
+                <span>Regulatory Filings Made Simple</span>
+              </li>
+              <li class="checklist__item">
+                <svg class="checklist__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-1.15 14.35L6.5 12l1.4-1.4 2.95 2.95 5.25-5.25 1.4 1.4z" />
+                </svg>
+                <span>Tailored Solutions For Independent Analysts &amp; Firms</span>
+              </li>
+            </ul>
+
+            <div class="hero__actions" id="contact">
+              <a href="#why-compliance" class="btn btn--primary btn--wide">Get Started</a>
+              <a href="#contact" class="btn btn--secondary btn--wide">Book A Consultation</a>
+            </div>
+          </div>
+
+          <div class="hero__media">
+            <img
+              class="hero__img"
+              src="assets/images/hero-illustration.png"
+              alt="Research analyst reviewing compliance reports on a laptop"
+              width="740"
+              height="607"
+              fetchpriority="high"
+            />
+
+            <div class="stat-badge stat-badge--trusted" aria-label="Trusted by 250 plus professionals">
+              <span class="stat-badge__icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M20 7h-4V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2H4a2 2 0 0 0-2 2v3h20V9a2 2 0 0 0-2-2zm-6 0h-4V5h4v2zM2 14v5a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5h-8v1.5a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1V14H2z" />
+                </svg>
+              </span>
+              <div class="stat-badge__copy">
+                <span class="stat-badge__label">Trusted By</span>
+                <span class="stat-badge__value">250+</span>
+                <span class="stat-badge__sub">Professionals</span>
+              </div>
+            </div>
+
+            <div class="stat-badge stat-badge--rating" aria-label="4.8 out of 5 clients rating">
+              <span class="stat-badge__score">4.8</span>
+              <div class="stat-badge__rating-meta">
+                <div class="stat-badge__stars" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+                </div>
+                <span class="stat-badge__label">Clients Rating</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Compliance Matters Section -->
+      <section class="compliance" id="why-compliance" aria-labelledby="compliance-heading">
+        <div class="container compliance__inner">
+          <div class="compliance__header">
+            <h2 class="compliance__title" id="compliance-heading">
+              Why <span class="text-accent">Compliance Matters</span> For Research Analysts
+            </h2>
+            <p class="compliance__intro">
+              In Today's Regulatory Environment, Even A Small Oversight Can Lead To Penalties,
+              Reputational Risks, And Loss Of Client Trust. We Help Research Analysts And Firms
+              Navigate Complex Compliance Requirements So They Can Focus On Delivering High-Quality
+              Research Without Worry.
+            </p>
+          </div>
+
+          <div class="compliance__body">
+            <div class="compliance__media">
+              <img
+                class="compliance__decor-arrow"
+                src="assets/icons/decor-swirl-arrow.png"
+                alt=""
+                width="35"
+                height="129"
+                loading="lazy"
+                decoding="async"
+                aria-hidden="true"
+              />
+              <img
+                class="compliance__img"
+                src="assets/images/why-compliance-illustration.png"
+                alt="Analyst working on laptop in front of compliance analytics dashboard"
+                width="594"
+                height="594"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+
+            <div class="compliance__cards" id="pricing">
+              <article class="feature-card">
+                <img
+                  class="feature-card__icon"
+                  src="assets/icons/icon-regulatory.png"
+                  alt=""
+                  width="36"
+                  height="36"
+                  loading="lazy"
+                  decoding="async"
+                  aria-hidden="true"
+                />
+                <div class="feature-card__body">
+                  <h3 class="feature-card__title">Regulatory Clarity</h3>
+                  <p class="feature-card__text">
+                    We Decode Complex Compliance Rules Into Simple, Actionable Steps.
+                  </p>
+                </div>
+              </article>
+
+              <article class="feature-card">
+                <img
+                  class="feature-card__icon"
+                  src="assets/icons/icon-filings.png"
+                  alt=""
+                  width="36"
+                  height="36"
+                  loading="lazy"
+                  decoding="async"
+                  aria-hidden="true"
+                />
+                <div class="feature-card__body">
+                  <h3 class="feature-card__title">Hassle-Free Filings Clarity</h3>
+                  <p class="feature-card__text">
+                    From Registration To Ongoing Reporting—We Manage It End-To-End.
+                  </p>
+                </div>
+              </article>
+
+              <article class="feature-card" id="faq">
+                <img
+                  class="feature-card__icon"
+                  src="assets/icons/icon-risk.png"
+                  alt=""
+                  width="36"
+                  height="36"
+                  loading="lazy"
+                  decoding="async"
+                  aria-hidden="true"
+                />
+                <div class="feature-card__body">
+                  <h3 class="feature-card__title">Risk Protection</h3>
+                  <p class="feature-card__text">
+                    Stay Ahead Of Audits, Inspections, And Compliance Gaps With Proactive Support.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <img
+          class="compliance__decor-chevrons"
+          src="assets/icons/decor-chevrons.png"
+          alt=""
+          width="138"
+          height="35"
+          loading="lazy"
+          decoding="async"
+          aria-hidden="true"
+        />
+      </section>
+    </main>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
